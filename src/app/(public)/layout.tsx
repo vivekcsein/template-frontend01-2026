@@ -1,4 +1,6 @@
-const PublicLayout = ({ children }: Readonly<{ children: React.ReactNode }>) => {
+const PublicLayout = ({
+  children,
+}: Readonly<{ children: React.ReactNode }>) => {
   return <>{children}</>;
 };
 

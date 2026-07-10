@@ -1,3 +1,9 @@
+import HomePage from "@/components/features/home/HomePage";
+
 export default function Home() {
-  return <main>Next.js beginner template...</main>;
+  return (
+    <div className="mx-auto">
+      <HomePage />
+    </div>
+  );
 }

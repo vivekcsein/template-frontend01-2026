@@ -69,7 +69,7 @@ Update the aliases to match the project architecture.
 {
   "aliases": {
     "components": "@/components",
-    "utils": "@/packages/utils/shadcn",
+    "utils": "@/packages/utils/cn",
     "ui": "@/components/ui/shadcn",
     "lib": "@/packages",
     "hooks": "@/packages/hooks"

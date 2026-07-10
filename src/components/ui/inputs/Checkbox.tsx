@@ -11,10 +11,21 @@ const Checkbox = React.forwardRef<HTMLInputElement, CheckboxProps>(
 
     return (
       <label htmlFor={inputId} className="checkbox-wrapper relative">
-        <input ref={ref} id={inputId} type="checkbox" className="checkbox-input" {...props} />
+        <input
+          ref={ref}
+          id={inputId}
+          type="checkbox"
+          className="checkbox-input"
+          {...props}
+        />
 
         <div className="checkbox-box">
-          <svg viewBox="0 0 24 24" className="checkbox-check">
+          <svg
+            viewBox="0 0 24 24"
+            className="checkbox-check"
+            aria-hidden="true"
+            focusable="false"
+          >
             <path d="M5 13l4 4L19 7" />
           </svg>
         </div>

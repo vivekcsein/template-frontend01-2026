@@ -1,7 +1,7 @@
 import "server-only";
 
-import type { SVGProps } from "react";
 import { icons } from "lucide-react";
+import type { SVGProps } from "react";
 
 type LucideIconName = keyof typeof icons;
 

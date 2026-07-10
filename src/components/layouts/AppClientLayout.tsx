@@ -1,6 +1,8 @@
 "use client";
 
-import FontProvider from "../providers/FontProvider";
+import { AuthProvider } from "@/components/providers/AuthProvider";
+import { ThemeProvider } from "@/components/providers/ThemeProvider";
+import BackgroundGradient from "../ui/background/BackgroundGradient";
 
 interface AppClientLayoutProps {
   children: React.ReactNode;
@@ -8,9 +10,13 @@ interface AppClientLayoutProps {
 
 const AppClientLayout = ({ children }: Readonly<AppClientLayoutProps>) => {
   return (
-    <main className="flex flex-col">
-      <FontProvider>{children}</FontProvider>
-    </main>
+    <ThemeProvider>
+      <AuthProvider>
+        <main className="flex flex-col justify-center items-center">
+          <BackgroundGradient>{children}</BackgroundGradient>
+        </main>
+      </AuthProvider>
+    </ThemeProvider>
   );
 };
 

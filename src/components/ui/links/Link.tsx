@@ -1,5 +1,5 @@
 import NextLink, { type LinkProps as NextLinkProps } from "next/link";
-import { type ComponentPropsWithoutRef, type ReactNode } from "react";
+import type { ComponentPropsWithoutRef, ReactNode } from "react";
 import { cn } from "@/packages/utils/cn";
 
 type LinkProps = NextLinkProps &

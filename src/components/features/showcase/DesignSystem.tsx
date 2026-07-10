@@ -1,6 +1,6 @@
 "use client";
-import React from "react";
-import { Button, Input, Link } from "../index";
+import type React from "react";
+import { Button, Input, Link } from "@/components/ui";
 
 type ShowcaseItem = {
   title: string;
@@ -71,8 +71,11 @@ const sections: ShowcaseSection[] = [
   },
 ];
 
-const DesignSystemTest = () => {
-  const componentCount = sections.reduce((acc, section) => acc + section.items.length, 0);
+const DesignSystem = () => {
+  const componentCount = sections.reduce(
+    (acc, section) => acc + section.items.length,
+    0,
+  );
 
   return (
     <main className="bg-background min-h-screen">
@@ -92,8 +95,8 @@ const DesignSystemTest = () => {
             </h1>
 
             <p className="text-muted-foreground mx-auto mt-6 max-w-2xl text-lg leading-8">
-              A collection of reusable, accessible and production-ready UI components designed for
-              consistency across the application.
+              A collection of reusable, accessible and production-ready UI
+              components designed for consistency across the application.
             </p>
 
             <div className="mt-12 grid grid-cols-3 gap-6">
@@ -109,7 +112,9 @@ const DesignSystemTest = () => {
 
               <div className="bg-card rounded-2xl border p-6">
                 <div className="text-3xl font-bold">✓</div>
-                <p className="text-muted-foreground mt-1 text-sm">Theme Ready</p>
+                <p className="text-muted-foreground mt-1 text-sm">
+                  Theme Ready
+                </p>
               </div>
             </div>
           </div>
@@ -122,9 +127,13 @@ const DesignSystemTest = () => {
         {sections.map((section) => (
           <section key={section.title} className="space-y-10">
             <div>
-              <h2 className="text-3xl font-bold tracking-tight">{section.title}</h2>
+              <h2 className="text-3xl font-bold tracking-tight">
+                {section.title}
+              </h2>
 
-              <p className="text-muted-foreground mt-2 max-w-2xl">{section.description}</p>
+              <p className="text-muted-foreground mt-2 max-w-2xl">
+                {section.description}
+              </p>
             </div>
 
             <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
@@ -156,4 +165,4 @@ const DesignSystemTest = () => {
   );
 };
 
-export default DesignSystemTest;
+export default DesignSystem;

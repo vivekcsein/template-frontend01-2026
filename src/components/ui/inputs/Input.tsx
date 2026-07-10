@@ -1,4 +1,5 @@
 import React from "react";
+import { cn } from "@/packages/utils/cn";
 
 interface InputProps extends React.InputHTMLAttributes<HTMLInputElement> {
   label?: string;
@@ -6,7 +7,7 @@ interface InputProps extends React.InputHTMLAttributes<HTMLInputElement> {
 }
 
 const Input = React.forwardRef<HTMLInputElement, InputProps>(
-  ({ label, error, className = "", id, ...props }, ref) => {
+  ({ label, error, className, id, ...props }, ref) => {
     const generatedId = React.useId(); // ✅ always called
     const inputId = id ?? generatedId; // ✅ safe fallback
 
@@ -21,7 +22,7 @@ const Input = React.forwardRef<HTMLInputElement, InputProps>(
         <input
           ref={ref}
           id={inputId}
-          className={`input relative ${error ? "input-error" : ""} ${className}`}
+          className={cn("input relative", error && "input-error", className)}
           {...props}
         />
 

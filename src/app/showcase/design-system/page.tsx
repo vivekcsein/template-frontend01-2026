@@ -1,9 +1,9 @@
-import DesignSystemTest from "@/components/ui/test/DesignSystemTest";
+import DesignSystem from "@/components/features/showcase/DesignSystem";
 
 const DesignSystemPage = () => {
   return (
     <section className="flex min-h-screen flex-col items-center justify-center py-2">
-      <DesignSystemTest />
+      <DesignSystem />
     </section>
   );
 };

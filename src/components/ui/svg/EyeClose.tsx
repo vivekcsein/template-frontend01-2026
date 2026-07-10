@@ -9,6 +9,8 @@ const EyeClose = () => {
       strokeWidth="2"
       strokeLinecap="round"
       strokeLinejoin="round"
+      aria-hidden="true"
+      focusable="false"
     >
       {/* Eye shape */}
       <path

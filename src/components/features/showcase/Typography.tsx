@@ -1,4 +1,4 @@
-const TypographyTest = () => {
+const Typography = () => {
   const items = [
     { name: "H1", preview: <h1>Heading h1</h1> },
     { name: "H2", preview: <h2>Heading h2</h2> },
@@ -81,12 +81,17 @@ const TypographyTest = () => {
       <div className="mx-auto max-w-7xl">
         <header className="mb-10">
           <h1>Typography & HTML Elements</h1>
-          <p>Preview of all global typography and native HTML element styles.</p>
+          <p>
+            Preview of all global typography and native HTML element styles.
+          </p>
         </header>
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {items.map((item) => (
-            <article key={item.name} className="bg-card rounded-xl border p-6 shadow-sm">
+            <article
+              key={item.name}
+              className="bg-card rounded-xl border p-6 shadow-sm"
+            >
               <h6 className="text-muted-foreground mb-4 text-center tracking-wider uppercase">
                 {item.name}
               </h6>
@@ -102,4 +107,4 @@ const TypographyTest = () => {
   );
 };
 
-export default TypographyTest;
+export default Typography;

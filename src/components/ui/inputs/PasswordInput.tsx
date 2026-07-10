@@ -1,15 +1,17 @@
 "use client";
 import React, { useState } from "react";
-import EyeClose from "../svg/EyeClose";
-import EyeOpen from "../svg/EyeOpen";
+import EyeClose from "@/components/ui/svg/EyeClose";
+import EyeOpen from "@/components/ui/svg/EyeOpen";
+import { cn } from "@/packages/utils/cn";
 
-interface PasswordInputProps extends React.InputHTMLAttributes<HTMLInputElement> {
+interface PasswordInputProps
+  extends React.InputHTMLAttributes<HTMLInputElement> {
   label?: string;
   error?: string;
 }
 
 const PasswordInput = React.forwardRef<HTMLInputElement, PasswordInputProps>(
-  ({ label, error, className = "", id, ...props }, ref) => {
+  ({ label, error, className, id, ...props }, ref) => {
     const generatedId = React.useId();
     const inputId = id ?? generatedId;
 
@@ -28,17 +30,23 @@ const PasswordInput = React.forwardRef<HTMLInputElement, PasswordInputProps>(
             ref={ref}
             id={inputId}
             type={show ? "text" : "password"}
-            className={`input with-icon-right ${error ? "input-error" : ""} ${className}`}
+            className={cn(
+              "input with-icon-right",
+              error && "input-error",
+              className,
+            )}
             {...props}
           />
 
-          <span
+          <button
+            type="button"
             className="input-icon-btn"
             onClick={() => setShow((prev) => !prev)}
             aria-label={show ? "Hide password" : "Show password"}
+            aria-pressed={show}
           >
             {show ? <EyeOpen /> : <EyeClose />}
-          </span>
+          </button>
         </div>
 
         {error && <span className="input-error-text">{error}</span>}

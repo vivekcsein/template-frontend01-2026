@@ -1,37 +1,37 @@
 {
   "name": "create-frontend-2026",
-  "version": "2.1.1",
+  "version": "3.0.0",
   "description": "Future-ready 2026 frontend template for creating robust, enterprise-level web apps.",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
-    "lint:eslint": "eslint",
-    "format": "prettier --write .",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "check": "biome check --write .",
+    "typecheck": "tsc --noEmit",
+    "verify": "bun run lint && bun run format && bun run check && bun run typecheck",
     "prepare": "husky"
   },
   "dependencies": {
-    "lucide-react": "^1.20.0",
-    "next": "16.2.9",
+    "lucide-react": "^1.24.0",
+    "next": "16.2.10",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "react-hook-form": "^7.81.0",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
+    "@biomejs/biome": "2.2.0",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "babel-plugin-react-compiler": "1.0.0",
     "clsx": "^2.1.1",
-    "eslint": "^9",
-    "eslint-config-next": "16.2.9",
-    "eslint-config-prettier": "^10.1.8",
     "husky": "^9.1.7",
-    "lint-staged": "^17.0.7",
-    "prettier": "^3.8.4",
-    "prettier-plugin-tailwindcss": "^0.8.0",
+    "lint-staged": "^17.0.8",
     "tailwind-merge": "^3.6.0",
     "tailwindcss": "^4",
     "typescript": "^5"
@@ -46,11 +46,11 @@
   ],
   "lint-staged": {
     "*.{js,ts,tsx}": [
-      "eslint --fix",
-      "prettier --write"
+      "biome check",
+      "biome format --write ."
     ],
     "*.{json,md,css}": [
-      "prettier --write"
+      "biome format --write ."
     ]
   },
   "keywords": [
@@ -59,7 +59,7 @@
     "next.js",
     "react.js",
     "frontend",
-    "enterprise-web-app"
+    "biome"
   ],
   "author": "@vivekcsein"
 }
