@@ -9,7 +9,7 @@ import {
   useMemo,
   useState,
 } from "react";
-import type { LoginInput, RegisterInput } from "@/packages/schemas/schema.auth";
+import type { LoginInput, RegisterInput } from "@/packages/schemas/auth.schema";
 
 export interface AuthUser {
   id: string;

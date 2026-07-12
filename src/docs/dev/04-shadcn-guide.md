@@ -16,6 +16,12 @@ Run the initialization command:
 bunx --bun shadcn@latest init
 ```
 
+or
+
+```bash
+bunx --bun shadcn@latest init -t next
+```
+
 Follow the prompts and select the appropriate configuration for your project.
 
 After initialization, Shadcn will generate:

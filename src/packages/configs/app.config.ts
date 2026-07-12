@@ -1,4 +1,4 @@
-import { envAppConfig } from "@/packages/env/env.app";
+import { envAppConfig } from "@/packages/env/app.env";
 
 /**
  * config.app.ts

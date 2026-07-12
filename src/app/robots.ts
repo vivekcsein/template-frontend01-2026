@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { appConfig } from "@/packages/configs/config.app";
+import { appConfig } from "@/packages/configs/app.config";
 
 const robots = (): MetadataRoute.Robots => ({
   rules: [

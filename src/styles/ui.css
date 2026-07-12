@@ -102,7 +102,7 @@ Link.link-accent::after {
    BUTTON (PREMIUM + GLOSSY)
    ========================================================= */
 
-.btn {
+.primary-btn {
   font-family: inherit;
   font-size: 0.9375rem;
   font-weight: 500;
@@ -142,7 +142,7 @@ Link.link-accent::after {
 }
 
 /* ✨ Glossy Shine Layer */
-.btn::before {
+.primary-btn::before {
   content: "";
   position: absolute;
   top: 0;
@@ -161,7 +161,7 @@ Link.link-accent::after {
 }
 
 /* 🔥 Shine animation on hover */
-.btn:hover::before {
+.primary-btn:hover::before {
   animation: shine 0.9s ease forwards;
 }
 
@@ -172,7 +172,7 @@ Link.link-accent::after {
 }
 
 /* 💜 Hover (lift + glow) */
-.btn:hover {
+.primary-btn:hover {
   transform: translateY(-2px);
 
   box-shadow:
@@ -183,13 +183,13 @@ Link.link-accent::after {
 }
 
 /* ⚡ Active (press) */
-.btn:active {
+.primary-btn:active {
   transform: scale(0.96);
   box-shadow: 0 5px 12px hsl(var(--primary) / 0.25);
 }
 
 /* ♿ Focus */
-.btn:focus-visible {
+.primary-btn:focus-visible {
   outline: none;
   box-shadow:
     0 0 0 2px hsl(var(--background)),
@@ -197,7 +197,7 @@ Link.link-accent::after {
 }
 
 /* Disabled */
-.btn:disabled {
+.primary-btn:disabled {
   opacity: 0.5;
   cursor: not-allowed;
   transform: none;
@@ -205,12 +205,12 @@ Link.link-accent::after {
 }
 
 /* ghost button */
-.btn.ghost {
+.primary-btn.ghost {
   background: transparent;
   color: hsl(var(--primary));
   border: 1px solid hsl(var(--primary) / 0.3);
 }
 
-.btn.ghost:hover {
+.primary-btn.ghost:hover {
   background: hsl(var(--primary) / 0.1);
 }

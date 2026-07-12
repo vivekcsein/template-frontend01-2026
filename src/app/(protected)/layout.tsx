@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
 import { useAuth } from "@/components/providers/AuthProvider";
-import { appConfig } from "@/packages/configs/config.app";
+import { appConfig } from "@/packages/configs/app.config";
 
 /**
  * Route guard for everything under (protected)/. Redirects to

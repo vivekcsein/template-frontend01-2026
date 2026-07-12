@@ -4,7 +4,7 @@ import { useSyncExternalStore } from "react";
 import {
   BREAKPOINTS,
   type BreakpointKey,
-} from "@/packages/configs/config.styles";
+} from "@/packages/configs/styles.config";
 
 /**
  * useBreakpoints

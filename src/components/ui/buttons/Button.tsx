@@ -1,22 +1,34 @@
 import React from "react";
 import { cn } from "@/packages/utils/cn";
+import type { Variants } from "@/types/app";
 
-interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
+export interface ButtonProps
+  extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   label?: string;
+  variant?: Variants;
 }
 
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ label, children, className, ...props }, ref) => {
-    return (
-      <button
-        ref={ref}
-        className={cn("btn", className)}
-        {...props} // ✅ all native props (type, disabled, etc.)
-      >
-        {label ?? children}
-      </button>
-    );
-  },
+  (
+    {
+      label,
+      children,
+      className,
+      variant = "primary",
+      type = "button", // Prevent accidental form submission
+      ...props
+    },
+    ref,
+  ) => (
+    <button
+      ref={ref}
+      type={type}
+      className={cn(`${variant}-btn`, className)}
+      {...props}
+    >
+      {label ?? children}
+    </button>
+  ),
 );
 
 Button.displayName = "Button";

@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { MetadataRoute } from "next";
-import { appConfig } from "@/packages/configs/config.app";
+import { appConfig } from "@/packages/configs/app.config";
 
 const getBlogSlugs = (): string[] => {
   const blogDir = path.join(process.cwd(), "content", "blogs");

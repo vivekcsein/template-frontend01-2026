@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { appConfig } from "@/packages/configs/config.app";
+import { appConfig } from "@/packages/configs/app.config";
 
 export const AppMetaData: Metadata = {
   title: appConfig.site.title,

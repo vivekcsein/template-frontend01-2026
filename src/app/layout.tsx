@@ -7,8 +7,8 @@ import {
   DESIGN_LANGUAGE,
   getFontVariable,
   getFontVariableClassNames,
-} from "@/packages/configs/config.fonts";
-import { AppMetaData } from "@/packages/metadata/meta.app";
+} from "@/packages/configs/fonts.config";
+import { AppMetaData } from "@/packages/metadata/app.metadata";
 
 export const metadata = AppMetaData;
 
